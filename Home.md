@@ -1,1 +1,5 @@
-Welcome to the steps_install_fedora_29_nvidia_DELL-G7-7588 wiki!
+=-=-=-=-=-=   INSTALANDO O FEDORA 29 NO DELL G7 MODELO 7588 COM PLACA GRÁFICA HÍBRIDA NVIDIA GTX-1050TI =-=-=-=-=-=
+
+PASSO 01 - CONFIGURANDO A BIOS.
+
+file:///home/sylvio/Imagens/BIOS-01.png
